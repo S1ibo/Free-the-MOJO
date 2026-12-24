@@ -20,12 +20,13 @@ Today was relatively uneventful. At first I finished up the disassembly of the p
 
 ![Hight max Original](bilder/IMG_1313.jpeg)
 
-![Parts to reuse](bilder/IMG_1316.jpeg)
+![Parts to reuse](bilder/IMG_1316.png)
 
 **Total time spent: 2h 30min**
 
 ## December 23, 2026: First Fusion file
 I started to model my first part in Fusion. I started by modeling the holding for the horizontal movements in the printer. I'm still a beginner so I wasted way too much time on measuring and transferring those measurements. After 2 hours I'm still not even finished with the first side. In the future I want to improve my CAD skills so I can work faster. For the future i want to model the rest of my already given parts so that i can assemble them.
+
 
 ![First Fusion thing](bilder/cad-start.jpg)
 
