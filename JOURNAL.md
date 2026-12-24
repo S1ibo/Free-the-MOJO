@@ -22,6 +22,7 @@ Today was relatively uneventful. At first I finished up the disassembly of the p
 
 ![Parts to reuse](bilder/IMG_1316.png)
 
+
 **Total time spent: 2h 30min**
 
 ## December 23, 2026: First Fusion file
