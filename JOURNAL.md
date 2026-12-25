@@ -3,7 +3,7 @@ title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
 description: "Building a new 3D printer from an Old Stratasys MOJO"
 created_at: "2026-12-22"
-total_time: "6h 40min"
+total_time: "14h 40min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -27,8 +27,26 @@ Today was relatively uneventful. At first I finished up the disassembly of the p
 
 ## December 23, 2026: First Fusion file
 I started to model my first part in Fusion. I started by modeling the holding for the horizontal movements in the printer. I'm still a beginner so I wasted way too much time on measuring and transferring those measurements. After 2 hours I'm still not even finished with the first side. In the future I want to improve my CAD skills so I can work faster. For the future i want to model the rest of my already given parts so that i can assemble them.
+I started to model my first part in Fusion. I started by modelling the holding for the horizontal movements in the printer. I'm still a beginner so I wasted way too much time on measuring and transferring those measurements. After 2 hours I'm still not even finished with the first side. In the future I want to improve my CAD skills so I can work faster. For the future i want to model the rest of my already given parts so that I can assemble them.
 
 
 ![First Fusion thing](bilder/cad-start.jpg)
 
 **Total time spent: 1h 30min**
+
+## December 24, 2026: Two slides finished
+I finished up the part that I started yesterday and started with a new one. Both models are digitalised parts that were originally in the MOJO and were used for the horizontal movement in the Y axis. I wanted to spend only 1 hour on the project today but I was so locked in that I didn't feel the time passing. I'm very proud of my models since it’s the first time that I modelled something like this and I'm very happy with the results of today.
+
+![Fusion part complete](bilder/Strebe1.jpg)
+![Fusion part2 complete](bilder/Bildschirmfoto 2026-12-24 um 15.51.25.jpg)
+
+**Total time spent: 2h 15min**
+
+## December 25, 2026: First assembly in CAD
+I modelled the rest of the parts from the MOJO that I want to reuse except for the motors because I don't know how I should model them and the middle sled which I couldn't disassemble since its glued. After I spent way too much time with the parts and measuring everything so that the final model looks somewhat like the original. I had around 4 hours just for the last parts and another hour and a half just for aligning everything and the parts are still not connected. I'm still very happy with the result of today since it looks very much like the actual thing and all of the measurements are correct. I want to improve my CAD speed since i spent way to much time on what looks like very little. 
+ 
+![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.30.42)
+![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.31.11)
+![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.31.02)
+
+**Total time spent: 5h 45min**
